@@ -29,7 +29,6 @@ def show_results(frequencies, total_words, verb_count):
     for word, count in frequencies.most_common(10):
         print(f"{word} — {count}")
 
-
 def main():
     download_resources()
     frequencies, total_words, verb_count = analyze_text()
