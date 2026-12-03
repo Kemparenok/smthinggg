@@ -31,7 +31,6 @@ def show_results(frequencies, total_words, verb_count):
 
 
 def main():
-    """Запускает программу."""
     download_resources()
     frequencies, total_words, verb_count = analyze_text()
     show_results(frequencies, total_words, verb_count)
