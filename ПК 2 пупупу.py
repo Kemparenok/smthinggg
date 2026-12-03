@@ -34,6 +34,4 @@ def main():
     frequencies, total_words, verb_count = analyze_text()
     show_results(frequencies, total_words, verb_count)
 
-
-if __name__ == "__main__":
     main()
